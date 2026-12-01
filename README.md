@@ -106,6 +106,9 @@ openssl req -x509 -newkey rsa:2048 -nodes -days 365 \
 
 ## Ejecución
 
+Si se conserva la conexion a la base de datos en aiven, mientras se este conectado en RIUV
+se recomienda usar vpn o conectarse a otra red que permita el trafico a la base de datos
+
 ```bash
 npm start
 ```
